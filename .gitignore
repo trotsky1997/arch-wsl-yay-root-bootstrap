@@ -1,0 +1,6 @@
+/tmp/
+*.pkg.tar.zst
+*.pkg.tar.zst.sig
+src/
+pkg/
+*.log
